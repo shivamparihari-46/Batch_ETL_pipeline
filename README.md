@@ -1,0 +1,132 @@
+# 🏗️ Multi-Stage ETL Pipeline using PySpark for Retail Sales Analytics
+
+## 📌 Overview
+This project implements a multi-stage ETL pipeline using PySpark to process raw retail sales data and generate meaningful business insights.
+
+The pipeline follows a structured **Medallion Architecture (Bronze–Silver–Gold)** to transform raw data into analytics-ready datasets.
+
+---
+
+## 🎯 Objective
+To design an end-to-end data pipeline that:
+- Ingests raw data
+- Cleans and enriches it
+- Generates business-level insights for decision-making
+
+---
+
+## 🏛️ Architecture
+
+### Medallion Architecture
+
+---
+
+## 🥉 Bronze Layer (Data Ingestion)
+
+- Loaded raw sales data from CSV files
+- Applied schema inference for initial structure
+- Data stored in its original format without modification
+
+---
+
+## 🥈 Silver Layer (Data Transformation & Enrichment)
+
+The silver layer prepares data for analysis by applying cleaning and transformations.
+
+### Key Operations:
+- Removed fully null records
+- Handled missing values in critical columns
+- Performed data type corrections
+- Extracted date-based features (month, week)
+- Joined sales data with store metadata (region, size, type)
+
+### Advanced Transformations:
+- Sales segmentation (High, Medium, Low)
+- Temperature bucketing (Cold, Moderate, Hot)
+- Sales normalization for comparative analysis
+- Derived features and conditional flags
+
+---
+
+## 🥇 Gold Layer (Business Insights)
+
+The gold layer focuses on generating actionable insights.
+
+### Key Aggregations:
+- Region-wise total sales
+- Store-wise performance
+- Monthly sales trends
+- Holiday vs non-holiday sales impact
+- Sales category distribution
+- Temperature-based sales analysis
+- Store type performance (Urban, Suburban, Rural)
+- Sales volatility using standard deviation
+
+### Advanced Insights:
+- Top and bottom performing stores
+- Region + month seasonal trends
+- Sales variability across stores
+
+---
+
+## 📊 Key Business Insights
+
+- Certain regions consistently outperform others in total sales
+- Sales show strong seasonal patterns across months
+- Holidays have a measurable impact on sales performance
+- Urban stores tend to outperform rural stores
+- Some stores exhibit high volatility, indicating fluctuating or seasonal demand
+- External factors like temperature influence sales behavior
+
+---
+
+## 💾 Data Storage
+
+- Final outputs are stored in **Parquet format** for efficient querying and analytics
+- Structured directory layout reflecting Bronze, Silver, and Gold layers
+
+---
+
+## 🛠️ Tech Stack
+
+- PySpark
+- Python
+- Databricks
+- Parquet (storage format)
+
+---
+
+## 🚀 How to Run
+
+1. Load dataset into Databricks / local environment
+2. Execute Bronze layer (data ingestion)
+3. Run Silver layer transformations
+4. Execute Gold layer aggregations
+5. Access final outputs from structured storage folders
+
+---
+
+## 📈 Conclusion
+
+The project successfully demonstrates an end-to-end ETL pipeline that transforms raw data into structured, business-ready insights.
+
+It highlights:
+- Scalable data processing using PySpark
+- Structured pipeline design using Medallion Architecture
+- Integration of technical processing with business understanding
+
+---
+
+## 💡 Future Enhancements
+
+- Integration with cloud storage (AWS S3 / Data Lake)
+- Workflow automation using Airflow
+- Real-time data processing using streaming pipelines
+- Dashboard integration using Power BI / Tableau
+
+---
+
+## 👤 Shivam Parihari
+
+Built with a focus on data engineering fundamentals and business-driven analytics.
+Thank You for visiting❤️
