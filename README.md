@@ -79,6 +79,7 @@ Notebook Source: Linked via private GitHub repository (Git integration)
 Compute: Databricks Serverless
 
 The pipeline is idempotent — all Parquet writes use overwrite mode, ensuring re-runs due to failures or retries never produce duplicate or corrupted data.
+
 ![Successful Pipeline Run](pipeline_run.png)
 ---
 
