@@ -68,6 +68,19 @@ The gold layer focuses on generating actionable insights.
 - Sales variability across stores
 
 ---
+⚙️ Pipeline Orchestration & Scheduling
+The pipeline is automated using Databricks Jobs with a weekly cron trigger aligned to the data's update frequency.
+
+Scheduler: Databricks Jobs (Workflows)
+Cron Expression: 0 0 0 ? * 2 (Every Monday at 12:00 AM IST)
+Timezone: UTC+05:30 Asia/Calcutta
+Trigger Type: Time-based scheduled trigger
+Notebook Source: Linked via private GitHub repository (Git integration)
+Compute: Databricks Serverless
+
+The pipeline is idempotent — all Parquet writes use overwrite mode, ensuring re-runs due to failures or retries never produce duplicate or corrupted data.
+![Successful Pipeline Run](overview.png)
+---
 
 ## 📊 Key Business Insights
 
