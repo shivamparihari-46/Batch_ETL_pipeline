@@ -75,7 +75,7 @@ The gold layer focuses on generating actionable insights.
 ![Gold_Layer](gold.png)
 
 ---
-⚙️ Pipeline Orchestration & Scheduling
+### Pipeline Orchestration & Scheduling:
 The pipeline is automated using Databricks Jobs with a weekly cron trigger aligned to the data's update frequency.
 
 Scheduler: Databricks Jobs (Workflows)
