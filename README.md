@@ -1,9 +1,8 @@
 # 🏗️ Multi-Stage ETL Pipeline using PySpark for Retail Sales Analytics
 
 ## 📌 Overview
-This project implements a multi-stage ETL pipeline using PySpark to process raw retail sales data and generate meaningful business insights.
-
-The pipeline follows a structured **Medallion Architecture (Bronze–Silver–Gold)** to transform raw data into analytics-ready datasets.
+This project implements a production-style, multi-stage ETL pipeline built with PySpark on Databricks, designed to process raw retail sales data and generate actionable business insights at scale.
+The pipeline follows the Medallion Architecture (Bronze–Silver–Gold) — ingesting raw data into the Bronze layer via Databricks Unity Catalog Volumes, applying data cleaning, feature engineering, and enrichment in the Silver layer, and producing aggregated business intelligence outputs stored in Parquet format in the Gold layer — transforming raw, unstructured data into analytics-ready datasets.
 
 ---
 
