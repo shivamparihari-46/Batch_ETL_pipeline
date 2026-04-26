@@ -27,6 +27,8 @@ To design an end-to-end data pipeline that:
 - Applied schema inference for initial structure
 - Data stored in its original format without modification
 
+![Bronze_Layer](bronze.png)
+
 ---
 
 ## 🥈 Silver Layer (Data Transformation & Enrichment)
@@ -45,6 +47,9 @@ The silver layer prepares data for analysis by applying cleaning and transformat
 - Temperature bucketing (Cold, Moderate, Hot)
 - Sales normalization for comparative analysis
 - Derived features and conditional flags
+
+![Silver_Layer](silver.png)
+  
 
 ---
 
@@ -66,6 +71,8 @@ The gold layer focuses on generating actionable insights.
 - Top and bottom performing stores
 - Region + month seasonal trends
 - Sales variability across stores
+
+![Gold_Layer](gold.png)
 
 ---
 ⚙️ Pipeline Orchestration & Scheduling
