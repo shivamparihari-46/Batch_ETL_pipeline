@@ -5,7 +5,8 @@ This project implements a production-style, multi-stage ETL pipeline built with 
 
 The pipeline follows the Medallion Architecture (Bronze–Silver–Gold) — ingesting raw data into the Bronze layer via Databricks Unity Catalog Volumes, applying data cleaning, feature engineering, and enrichment in the Silver layer, and producing aggregated business intelligence outputs stored in Parquet format in the Gold layer — transforming raw, unstructured data into analytics-ready datasets.
 
-[For browser-based accessibility on GitHub, datasets are provided in CSV format, while the production pipeline utilizes Parquet for optimized performance and schema preservation.]
+For browser-based accessibility on GitHub, datasets are provided in CSV format, while the production pipeline utilizes Parquet for optimized performance and schema preservation.
+
 ---
 
 ## 🎯 Objective
