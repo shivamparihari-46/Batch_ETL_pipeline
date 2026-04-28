@@ -151,5 +151,5 @@ It highlights:
 
 ## 👤 Shivam Parihari
 
-Built with a focus on data engineering fundamentals and business-driven analytics.
+Built with a focus on data engineering fundamentals and business-driven analytics.<br>
 Thank You for visiting❤️
