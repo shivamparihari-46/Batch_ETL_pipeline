@@ -7,6 +7,8 @@ The pipeline follows the Medallion Architecture (Bronze–Silver–Gold) — ing
 
 For browser-based accessibility on GitHub, datasets are provided in CSV format, while the production pipeline utilizes Parquet for optimized performance and schema preservation.
 
+All output datasets are generated dynamically through the ETL pipeline and are not stored in the repository.
+
 ---
 
 ## 🎯 Objective
